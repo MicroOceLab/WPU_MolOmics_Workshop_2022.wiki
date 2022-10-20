@@ -23,3 +23,8 @@ _To download this repository, run the command below_
 
     $   git clone <INSERT REPO LINK>
 
+## What's next?
+
+Let's get this workshop started! Navigate your way through the sidebar on the right or click the link below to go to the first topic of the workshop.
+
+* [Introduction to Linux and bash](https://www.google.com/)

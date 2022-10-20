@@ -10,7 +10,7 @@
 
 ## What do you need beforehand?
 * A Linux operating system. In the workshop, Ubuntu 20.04 Linux distribution will be used.
-* Working FastQC and Trimmomatic that should be accessible through the $PATH variable. If you are a participant in the workshop, this should be installed in the provided VM image already.
+* Working FastQC and Trimmomatic that should be accessible through the `$PATH` variable. If you are a participant in the workshop, this should be installed in the provided VM image already.
 
 _To check if FastQC and Trimmomatic are present within the $PATH variable, the commands below should print out their corresponding directory_
 

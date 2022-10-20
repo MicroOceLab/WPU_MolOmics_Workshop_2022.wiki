@@ -3,7 +3,6 @@
 * This will serve as a complimentary resource to the ones that will be provided in the face-to-face workshop.
 * This instructional resource will mainly include the omics side of the workshop. The provided module in the face-to-face workshop is essentially a summarized version of what will be discussed in this page and in the workshop. Actual codes used in the demonstrations will be included in here for the reference of the participants and readers. 
 * This page (and the workshop) will encompass the following topics:
-  * Introduction to Linux and bash
   * Introduction to the command-line interface
   * Basic bash commands
   * Basic bash scripting
@@ -28,6 +27,6 @@ _To download this repository, run the command below. Alternatively, you can go t
 
 Let's get this workshop started! Navigate your way through the sidebar on the right or click the link below to go to the first topic of the workshop.
 
-* [Introduction to Linux and bash](https://www.google.com/) 
+* [Introduction to the command-line interface](https://www.google.com/) 
 
 **# NOTE NOT YET LINKED PROPERLY**

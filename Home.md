@@ -1,4 +1,4 @@
-# Welcome to the Mol-Omics Workshop!
+# Mol-Omics Workshop - WPU, Nov 2022
 ## What is this wiki page about?
 * This will serve as a complimentary resource to the ones that will be provided in the face-to-face workshop.
 * This instructional resource will mainly include the omics side of the workshop which encompasses the following:

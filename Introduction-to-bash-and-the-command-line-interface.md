@@ -75,4 +75,31 @@ There are more quirks to what is shallowly described above. So, if you want to l
 
 
 ## Shell expansion
-If we recall earlier, after the shell 
+If we recall earlier, after the shell breaks down the input into tokens, the next step it does is shell 🐚 expansion. There are different types of shell expansions and bash performs these in the same order listed below.
+1. Brace expansion
+2. Tilde expansion
+3. Parameter expansion
+4. Arithmetic expansion
+5. Command substitution
+6. Word splitting
+7. Filename expansion
+
+Let's go through each of this one by one. 
+
+* Brace expansion
+
+This expands the inside of a pair of curly brace (`{ }`) to generate arbitrary strings. For example, we can quickly create files with filenames from `my_file_1.txt` to `my_file_5.txt`.
+
+    $   touch my_file_{1..5}.txt
+
+The `..` symbol within the `{ }` tells bash to expand to the range of values. This could be applied to letters as well!
+
+    $   touch your_file_{a-c}.txt
+
+If you want to indicate specific values instead of a range, we can separate these values using a comma.
+
+    $   touch {juan,maria,jose}_file.txt
+
+* Tilde expansion
+
+This expands the tilde (`~`) symbol to the `$HOME` variable. 

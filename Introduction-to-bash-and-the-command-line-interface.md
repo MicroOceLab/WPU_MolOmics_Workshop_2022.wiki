@@ -102,4 +102,28 @@ If you want to indicate specific values instead of a range, we can separate thes
 
 * Tilde expansion
 
-This expands the tilde (`~`) symbol to the `$HOME` variable. 
+This simply expands the tilde (`~`) symbol to the `$HOME` variable.
+
+    $   echo ~
+    /home/username
+
+* Parameter expansion
+
+The `$` symbol expands a parameter name/variable to its corresponding value.
+
+    $   name1=juan
+    $   echo $name
+    juan
+
+You may want to add some characters before or after the referencing of the variable. To protect the variable, we can enclose it in curly braces. You may be asking, "what does "protecting the variable" mean?" For instance, if we want to append the text `_dela_cruz` to the variable `name1`, we can't do it as shown below because bash would refer to a variable named `name1_dela_cruz` when in fact it is not present.
+
+    $   echo $name1_dela_cruz
+
+For bash to correctly expand the variable `name1` and append `_dela_cruz`, we do as shown below.
+
+    $   echo ${name1}_dela_cruz
+    juan_dela_cruz
+
+There are cool functionalities as well that allow us to manipulate how a parameter is expanded and we will discuss a couple of them.
+
+ 

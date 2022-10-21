@@ -1,5 +1,4 @@
-# Introduction to bash and the command-line interface
-## Command-line interface
+# Command-line interface
 After opening your virtual machine (VM), you can open the terminal window/command-line by doing one of the following:
 * Press Ctrl+Alt+T, or
 * Right-click anywhere on the Desktop (or any space on an open folder), then click "Open in Terminal"

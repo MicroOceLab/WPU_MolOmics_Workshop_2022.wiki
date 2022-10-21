@@ -1,9 +1,9 @@
 # Mol-Omics Workshop - WPU, Nov 2022
 ## What is this wiki page about?
 * This will serve as a complimentary resource to the ones that will be provided in the face-to-face workshop.
-* This instructional resource will mainly include the omics side of the workshop. The provided module in the face-to-face workshop is essentially a summarized version of what will be discussed in this page and in the workshop. Actual codes used in the demonstrations will be included in here for the reference of the participants and readers. 
+* This instructional resource will mainly include the omics side of the workshop. The provided module in the face-to-face workshop is essentially a summarized version of what will be discussed on this page and in the workshop. Actual codes used in the demonstrations will be included in here for the reference of the participants and readers. 
 * This page (and the workshop) will encompass the following topics:
-  * Introduction to the command-line interface
+  * Introduction to bash and the command-line interface
   * Basic bash commands
   * Basic bash scripting
   * Introductory bioinformatics tools

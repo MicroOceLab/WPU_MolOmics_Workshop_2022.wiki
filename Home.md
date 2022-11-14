@@ -22,5 +22,3 @@ _To download this repository, run the command below. Alternatively, you can go t
 Let's get this workshop started! Navigate your way through the sidebar on the right or click the link below to go to the first topic of the workshop.
 
 * [Introduction to the command-line interface](https://github.com/MicroOceLab/WPU_MolOmics_Workshop_2022/wiki/1.-Introduction-to-bash-and-the-command-line-interface) 
-
-**# NOTE NOT YET LINKED PROPERLY**

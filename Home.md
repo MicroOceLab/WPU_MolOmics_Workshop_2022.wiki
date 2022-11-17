@@ -10,8 +10,8 @@
 
 ## What do you need beforehand?
 * A Linux operating system. In the workshop, Ubuntu 20.04 Linux distribution will be used.
-* Working papara, raxmlHPC, gappa. If you are a participant of the workshop, this should already be installed in the virtual hard disk file that will be provided.
-* (Optional) Data files for this workshop that are stored in this repository. Some steps will show how to download these files from the original sources, however, for backup purposes, they will be stored in this repo as well.
+* Working `papara`, `raxmlHPC`, `gappa`. If you are a participant in the workshop, this should already be installed in the virtual hard disk file that will be provided.
+* (Optional) Data files for this workshop that are stored in this repository. Some of these are already available in the provided virtual hard disk.
 
 _To download this repository, run the command below. Alternatively, you can go to the repo's page then click "Code" > "Download ZIP" and finally extract the downloaded file._
 

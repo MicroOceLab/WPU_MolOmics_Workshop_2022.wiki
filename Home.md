@@ -15,7 +15,7 @@
 
 _To download this repository, run the command below. Alternatively, you can go to the repo's page then click "Code" > "Download ZIP" and finally extract the downloaded file._
 
-    $   git clone **#<INSERT REPO LINK>**
+    $   git clone https://github.com/MicroOceLab/WPU_MolOmics_Workshop_2022
 
 ## What's next?
 
